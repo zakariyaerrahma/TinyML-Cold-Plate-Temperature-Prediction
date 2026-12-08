@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+
+esp32_project/.pio/
+esp32_project/.cache/
+
+*.elf
+*.bin
+*.o
+screencmnds/
+models/*.keras
